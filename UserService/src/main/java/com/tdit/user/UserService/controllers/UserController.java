@@ -49,4 +49,9 @@ public class UserController {
         String message=userService.deleteUser(userId);
         return ResponseEntity.ok(message);
     }
+
+    @GetMapping("/test")
+    public String testMessage(){
+        return "This is the test message for the usercontroller to learn git";
+    }
 }
