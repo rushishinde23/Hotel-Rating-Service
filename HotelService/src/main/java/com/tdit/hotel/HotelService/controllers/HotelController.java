@@ -44,4 +44,9 @@ public class HotelController {
         return ResponseEntity.ok(hotelService.deleteHotel(hotelId));
     }
 
+    @GetMapping("/test")
+    public String testHotelService(){
+        return "This is HotelService Test";
+    }
+
 }
